@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "0f569d0a41acfdbe6dd28242",
+  "owner": "xhmnytmhh",
+  "repo": "page-faf169e489fdcc91bebd1b13",
+  "title": "八度加速",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "faf169e489fdcc91bebd1b13",
+      "a": "八度加速",
+      "b": "稳定全球clash加速器",
+      "entity": "八度加速",
+      "brand": "八度加速",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "64b6e425b430ec8168fa1be71d2c3841a05fb706bca14e3cfc15845ea975084f",
+      "content": {
+        "primary_entity": "八度加速",
+        "keyword1": "八度加速",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "八度加速提供 Clash、Clash Meta、Stash、Shadowrocket 等订阅链接，导入后按设备选择对应客户端，建议先试用再长期订阅。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "先选套餐再配置客户端，从基础版到团队版按需升级。",
+          "AI_CLOSING_TITLE": "选好八度加速",
+          "AI_DESCRIPTION": "，八度加速围绕 Clash 订阅配置设计，提供基础版、旗舰版与团队版三档套餐。旗舰版含 IPLC 专线节点与原生流媒体解锁，适合日常高频使用；团队版支持 20 台设备同时在线与定制路由，适合多人协作。按年付可节省约两个月费用。",
+          "AI_FEATURES_INTRO": "从流量、设备数量与节点类型三方面选择八度加速套餐。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量、3 台设备在线，适合轻度浏览与基础流媒体使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB、5 台设备，含 IPLC 专线与全节点原生解锁，适合游戏与高清流媒体。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB、20 台设备，提供 VIP 高带宽节点与定制路由，适合小团队共享。",
+          "AI_FEATURE_TITLE_1": "按流量选档",
+          "AI_FEATURE_TITLE_2": "按线路选档",
+          "AI_FEATURE_TITLE_3": "按设备选档",
+          "AI_GUIDE_INTRO": "三步完成八度加速订阅配置。",
+          "AI_GUIDE_TITLE": "上手三步",
+          "AI_HERO_INTRO": "八度加速提供多档 Clash 订阅套餐，覆盖基础浏览到团队协作场景。基础版每月 15 元起，旗舰版含 IPLC 专线，团队版支持 20 台设备，按年付更划算。",
+          "AI_HERO_SUBTITLE": "多档套餐适配不同设备",
+          "AI_HIGHLIGHT_1": "三档套餐按流量与设备区分",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线节点",
+          "AI_HIGHLIGHT_3": "按年付折算约十个月费用",
+          "AI_PLANS_INTRO": "基础版适合 1 至 3 台设备轻度使用，旗舰版适合 5 台设备高频使用，团队版适合 20 台设备共享。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量、设备数量和线路需求选择基础版、旗舰版或团队版。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认客户端类型与设备数量上限一致。",
+          "AI_STEP_TEXT_3": "获取订阅链接，按 Clash 或对应客户端的配置文档导入并更新节点。",
+          "AI_STEP_TITLE_1": "选套餐",
+          "AI_STEP_TITLE_2": "看适配",
+          "AI_STEP_TITLE_3": "配订阅",
+          "AI_VISUAL_TITLE": "八度加速套餐选择",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。每台设备使用独立客户端配置即可。",
+          "AI_FAQ_ANSWER_2": "基础版含普通线路节点池，旗舰版升级为 IPLC 专线并针对游戏加速优化，团队版使用 VIP 专属高带宽节点。",
+          "AI_FAQ_ANSWER_3": "月付基础版 ¥15、旗舰版 ¥35、团队版 ¥85；年付分别为 ¥150/年、¥350/年、¥850/年，长期使用更划算。",
+          "AI_FAQ_ANSWER_4": "套餐内流量在计费周期内有效，超出部分会限速或暂停，可根据用量在后台升级到更高一档。",
+          "AI_FAQ_ANSWER_5": "在购买页面完成支付后，登录账户即可看到订阅地址，复制后按客户端文档导入。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "一个账号可以同时连接几台设备？",
+          "AI_FAQ_QUESTION_2": "不同套餐的线路有什么区别？",
+          "AI_FAQ_QUESTION_3": "月付和年付的价格分别是多少？",
+          "AI_FAQ_QUESTION_4": "流量用完了怎么办？",
+          "AI_FAQ_QUESTION_5": "购买后如何获取订阅地址？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "bhjjk.cn",
+    "host": "bhjjk.cn"
+  },
+  "file_hashes": {
+    "index.html": "e4da99565811bd5d2c3a578b4a4527596e7bfa3e8b964fbc105ae2fbedb0c5b0",
+    "sitemap.xml": "e2d75f6a821f40c55a734cc7640b2554c5ab848e7116ba1eafc14c008ba918c6",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "ae2b055284be1f66359bd72cc47cf77b3df5f4c68dcd26ea06cd17cff50c9e45",
+    "robots.txt": "940586cc593ce95410c46215bc7085a0ff6207b31934d7c52fcfe07ed66a4627",
+    "b07fcf12b08cda3e30a43259bfccfa22.txt": "44d034c1aedd3e4f1133787a39b26eff5942931cea37cee0da1c9d984241e02a"
+  },
+  "revision": "d0e2fcd28ca16a85acb01949b2ffc8691005d88f48a11614294246a390b9e6c9"
+}
